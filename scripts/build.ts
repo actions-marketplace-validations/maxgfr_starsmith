@@ -19,6 +19,8 @@ await build({
   // Optional peers of llm-connect the Action never calls (browser speech, media, React).
   external: [
     "react",
+    "webslm",
+    "webslm/*",
     "onnxruntime-web",
     "@huggingface/transformers",
     "@ai-sdk/fal",
