@@ -17,6 +17,7 @@ await build({
     js: "import { createRequire as __createRequire } from 'node:module'; const require = __createRequire(import.meta.url);",
   },
   // Optional peers of llm-connect the Action never calls (browser speech, media, React).
+  alias: { "webslm/ai-sdk": "./scripts/webslm-unavailable.ts" },
   external: [
     "react",
     "onnxruntime-web",
